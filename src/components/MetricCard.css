@@ -1,0 +1,17 @@
+.metric-card {
+  padding: 20px;
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+}
+
+.metric-card-label {
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.metric-card-value {
+  margin-top: 8px;
+  color: #111827;
+  font-size: 24px;
+}
