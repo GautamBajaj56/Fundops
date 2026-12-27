@@ -1,21 +1,36 @@
-import MetricCard from "./MetricCard";
+import { useState } from 'react';
+import MetricCard from './MetricCard.jsx';
 
-export default function MetricsSection({ metrics }) {
+function MetricsSection({ metrics }) {
+  const [isVisible, setIsVisible] = useState(true);
+
+  function handleToggle() {
+    setIsVisible((currentVisibility) => !currentVisibility);
+  }
+
   return (
     <>
-      <section aria-label="Key metrics">
-        {metrics.length > 0 ? (
-          metrics.map((metric) => (
-            <MetricCard
-              key={metric.id}
-              label={metric.label}
-              value={metric.value}
-            />
-          ))
-        ) : (
-          <p>No metrics to display.</p>
-        )}
-</section>
+      <button type="button" onClick={handleToggle}>
+        {isVisible ? 'Hide metrics' : 'Show metrics'}
+      </button>
+
+      {isVisible && (
+        <section aria-label="Key metrics">
+          {metrics.length > 0 ? (
+            metrics.map((metric) => (
+              <MetricCard
+                key={metric.id}
+                label={metric.label}
+                value={metric.value}
+              />
+            ))
+          ) : (
+            <p>No metrics to display.</p>
+          )}
+        </section>
+      )}
     </>
   );
 }
+
+export default MetricsSection;
