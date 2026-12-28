@@ -16,3 +16,11 @@ body {
 .app-main {
   flex: 1;
 }
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+  padding: 24px 32px;
+}
+

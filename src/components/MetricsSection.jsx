@@ -15,7 +15,7 @@ function MetricsSection({ metrics }) {
       </button>
 
       {isVisible && (
-        <section aria-label="Key metrics">
+        <section className='metrics-grid' aria-label="Key metrics">
           {metrics.length > 0 ? (
             metrics.map((metric) => (
               <MetricCard
