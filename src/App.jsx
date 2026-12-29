@@ -9,10 +9,16 @@ function App() {
     { id: 'completed-today', label: 'Completed today', value: 8 },
   ];
   const tasks = [
-  { id: 1, title: 'Review vendor contract', status: 'In progress' },
-  { id: 2, title: 'Approve monthly invoice', status: 'Open' },
-  { id: 3, title: 'Send onboarding documents', status: 'Completed' },
-];
+    { id: 1, title: 'Review vendor contract', status: 'In progress' },
+    { id: 2, title: 'Approve monthly invoice', status: 'Open' },
+    { id: 3, title: 'Send onboarding documents', status: 'Completed' },
+    { id: 4, title: 'Investigate missing receipt', status: 'Open' },
+    { id: 5, title: 'Confirm wire instructions', status: 'In progress' },
+    { id: 6, title: 'Reconcile bank statement', status: 'Completed' },
+    { id: 7, title: 'Prepare quarterly report', status: 'Open' },
+    { id: 8, title: 'Verify capital call totals', status: 'In progress' },
+    { id: 9, title: 'Archive signed subscription agreement', status: 'Completed' },
+  ];
 
   return (
     <div className="app-layout">
