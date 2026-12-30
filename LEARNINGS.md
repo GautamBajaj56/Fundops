@@ -18,7 +18,8 @@ each task is reviewed and before starting the next one.
 | Recent task list | A child receives a task array, maps it into list items, and returns JSX from each callback. | Operations users can scan task names and statuses in one place. |
 | Task list syntax fix | Valid ternary expressions and fragment structure keep conditional JSX parseable. | Task status lists render reliably without build-breaking syntax errors. |
 | Prioritized task list and empty state | A component can derive status groups from props using local arrays without mutating the incoming task list. | Open work appears first, and users get clear feedback when no tasks exist. |
+| Titled dashboard panels | A component can receive JSX through `children` and nest components into a reusable render-tree branch. | Metrics and tasks appear as clearly titled dashboard panels with a consistent composition pattern. |
 
 ## Next lesson
 
-M1 — Keeping Components Pure is complete. Next page: Your UI as a Tree.
+M1 — Your UI as a Tree task is complete. M1 checkpoint remains.

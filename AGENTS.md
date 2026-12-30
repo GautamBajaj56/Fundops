@@ -27,7 +27,8 @@ React, JavaScript, Vite, plain CSS. React Router from M7.
 - [x] Responsive metric grid styling
 - [x] TaskList receives task data as props and renders keyed list items
 - [x] M1 — Keeping Components Pure task completed
-- [ ] M1 official-docs lessons are still in progress; next page: Your UI as a Tree
+- [x] M1 — Your UI as a Tree task completed
+- [ ] M1 checkpoint remains before moving to M2
 
 The feature and concept history is recorded in [LEARNINGS.md](LEARNINGS.md).
 

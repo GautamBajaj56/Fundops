@@ -2,6 +2,8 @@ import Sidebar from './components/Sidebar.jsx';
 import Navbar from './components/Navbar.jsx';
 import MetricsSection from './components/MetricsSection.jsx';
 import TaskList from './components/TaskList.jsx';
+import DashboardPanel from './components/DashboardPanel.jsx';
+
 function App() {
   const metrics = [
     { id: 'open-tasks', label: 'Open tasks', value: 12 },
@@ -29,9 +31,12 @@ function App() {
           <h2>Welcome back, Gautam</h2>
           <p>Here’s a quick look at your operations today.</p>
         </section>
-        <MetricsSection metrics={metrics}/>
-        <TaskList tasks = {tasks}/>
-        
+        <DashboardPanel title="Key metrics">
+          <MetricsSection metrics={metrics} />
+        </DashboardPanel>
+        <DashboardPanel title="Recent tasks">
+          <TaskList tasks={tasks} />
+        </DashboardPanel>
       </main>
     </div>
   );

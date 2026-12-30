@@ -1,4 +1,7 @@
 export default function TaskList({ tasks }) {
+    if (tasks.length === 0) {
+    return <p>No tasks to display</p>;
+  }
   const openTasks = [];
   const inProgressTasks = [];
   const completedTasks = [];
@@ -19,9 +22,7 @@ export default function TaskList({ tasks }) {
     }
   }
 
-  if (tasks.length === 0) {
-    return <p>No tasks to display</p>;
-  }
+  
 
   return (
     <>
