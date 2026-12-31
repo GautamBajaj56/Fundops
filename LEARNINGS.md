@@ -19,6 +19,7 @@ each task is reviewed and before starting the next one.
 | Task list syntax fix | Valid ternary expressions and fragment structure keep conditional JSX parseable. | Task status lists render reliably without build-breaking syntax errors. |
 | Prioritized task list and empty state | A component can derive status groups from props using local arrays without mutating the incoming task list. | Open work appears first, and users get clear feedback when no tasks exist. |
 | Titled dashboard panels | A component can receive JSX through `children` and nest components into a reusable render-tree branch. | Metrics and tasks appear as clearly titled dashboard panels with a consistent composition pattern. |
+| Funds overview table | `map()` renders keyed table rows from fund props; amounts stay in integer minor units and are formatted for display. | Operations users can compare each fund's vintage, committed capital, and status. |
 
 ## Next lesson
 

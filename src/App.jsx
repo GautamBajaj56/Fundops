@@ -3,6 +3,7 @@ import Navbar from './components/Navbar.jsx';
 import MetricsSection from './components/MetricsSection.jsx';
 import TaskList from './components/TaskList.jsx';
 import DashboardPanel from './components/DashboardPanel.jsx';
+import FundTable from './components/FundTable.jsx';
 
 function App() {
   const metrics = [
@@ -21,6 +22,32 @@ function App() {
     { id: 8, title: 'Verify capital call totals', status: 'In progress' },
     { id: 9, title: 'Archive signed subscription agreement', status: 'Completed' },
   ];
+  const funds = [
+    {
+      id: 'fund-i',
+      name: 'Fund I',
+      vintage: 2022,
+      committedMinorUnits: 2_500_000_000,
+      currency: 'INR',
+      status: 'Investing',
+    },
+    {
+      id: 'fund-ii',
+      name: 'Fund II',
+      vintage: 2024,
+      committedMinorUnits: 1_750_000_000,
+      currency: 'INR',
+      status: 'Fundraising',
+    },
+    {
+      id: 'seed-fund',
+      name: 'Seed Fund',
+      vintage: 2025,
+      committedMinorUnits: 600_000_000,
+      currency: 'INR',
+      status: 'Investing',
+    },
+  ];
 
   return (
     <div className="app-layout">
@@ -36,6 +63,9 @@ function App() {
         </DashboardPanel>
         <DashboardPanel title="Recent tasks">
           <TaskList tasks={tasks} />
+        </DashboardPanel>
+        <DashboardPanel title="Funds">
+          <FundTable funds={funds} />
         </DashboardPanel>
       </main>
     </div>

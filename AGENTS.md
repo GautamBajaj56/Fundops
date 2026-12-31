@@ -28,7 +28,8 @@ React, JavaScript, Vite, plain CSS. React Router from M7.
 - [x] TaskList receives task data as props and renders keyed list items
 - [x] M1 — Keeping Components Pure task completed
 - [x] M1 — Your UI as a Tree task completed
-- [ ] M1 checkpoint remains before moving to M2
+- [x] M1 checkpoint feature: reusable metric card and funds table implemented
+- [ ] M1 checkpoint explanation: explain stable keys and purity before moving to M2
 
 The feature and concept history is recorded in [LEARNINGS.md](LEARNINGS.md).
 
