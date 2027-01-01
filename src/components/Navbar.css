@@ -1,38 +1,58 @@
 .navbar {
-  height: 72px;
-  padding: 0 32px;
-  background: white;
-  border-bottom: 1px solid #e5e7eb;
+  min-height: 68px;
+  padding: 0 40px;
+  background: #fff;
+  border-bottom: 1px solid var(--color-line);
   display: flex;
   align-items: center;
   justify-content: space-between;
 }
 
 .navbar-title {
-  font-size: 20px;
+  font-size: 14px;
   font-weight: 600;
-  color: #111827;
+  color: #3c4a49;
+  letter-spacing: 0.01em;
 }
 
 .navbar-user {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 10px;
 }
 
 .navbar-avatar {
   width: 36px;
   height: 36px;
   border-radius: 50%;
-  background: #dbeafe;
-  color: #1d4ed8;
+  background: #e4f0eb;
+  color: var(--color-pine);
   display: flex;
   align-items: center;
   justify-content: center;
-  font-weight: 600;
+  font-size: 12px;
+  font-weight: 700;
 }
 
 .navbar-user-name {
   font-size: 14px;
-  color: #374151;
+  color: #3d4b49;
+  font-weight: 550;
+}
+
+@media (max-width: 900px) {
+  .navbar {
+    padding: 0 24px;
+  }
+}
+
+@media (max-width: 680px) {
+  .navbar {
+    min-height: 58px;
+    padding: 0 16px;
+  }
+
+  .navbar-user-name {
+    display: none;
+  }
 }

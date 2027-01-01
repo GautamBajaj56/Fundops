@@ -1,0 +1,111 @@
+.task-groups {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  overflow: hidden;
+  border: 1px solid var(--color-line);
+  border-radius: 8px;
+  background: #fff;
+}
+
+.task-group {
+  min-width: 0;
+  padding: 16px 17px 9px;
+}
+
+.task-group + .task-group {
+  border-left: 1px solid var(--color-line);
+}
+
+.task-group-heading {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.task-group-heading h3 {
+  color: #354442;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.task-count {
+  display: inline-grid;
+  min-width: 21px;
+  height: 21px;
+  place-items: center;
+  padding: 0 5px;
+  border-radius: 11px;
+  background: #edf3ef;
+  color: #45645a;
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+  font-weight: 650;
+}
+
+.task-group ol {
+  list-style: none;
+}
+
+.task-item {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 11px 0;
+  border-top: 1px solid #edf1ef;
+}
+
+.task-item-title {
+  min-width: 0;
+  color: #34413f;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.task-status,
+.fund-status {
+  display: inline-block;
+  flex-shrink: 0;
+  padding: 3px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.task-status--open,
+.fund-status--fundraising {
+  background: #fff2da;
+  color: #765313;
+}
+
+.task-status--in-progress,
+.fund-status--investing {
+  background: #e7f2ed;
+  color: #28634f;
+}
+
+.task-status--completed {
+  background: #edf0f2;
+  color: #52616a;
+}
+
+.task-group-empty,
+.task-empty {
+  padding: 12px 0;
+  color: var(--color-muted);
+  font-size: 13px;
+}
+
+@media (max-width: 980px) {
+  .task-groups {
+    grid-template-columns: 1fr;
+  }
+
+  .task-group + .task-group {
+    border-top: 1px solid var(--color-line);
+    border-left: 0;
+  }
+}

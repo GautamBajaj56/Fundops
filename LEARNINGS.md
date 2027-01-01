@@ -21,6 +21,7 @@ each task is reviewed and before starting the next one.
 | Titled dashboard panels | A component can receive JSX through `children` and nest components into a reusable render-tree branch. | Metrics and tasks appear as clearly titled dashboard panels with a consistent composition pattern. |
 | Funds overview table | `map()` renders keyed table rows from fund props; amounts stay in integer minor units and are formatted for display. | Operations users can compare each fund's vintage, committed capital, and status. |
 | Print funds action | A parent can pass an event handler through props for a child button to call on user interaction. | FundOps users can open the browser print dialog while viewing the fund overview. |
+| FundOps dashboard visual refresh | Shared CSS tokens and responsive component styles create hierarchy while keeping existing React data flow intact. | Fund managers can scan task status and capital figures more quickly on desktop and mobile. |
 
 ## Next lesson
 

@@ -1,7 +1,9 @@
+import './DashboardPanel.css';
+
 function DashboardPanel({ title, children }) {
   return (
-    <section>
-      <h2>{title}</h2>
+    <section className="dashboard-panel">
+      <h2 className="dashboard-panel-title">{title}</h2>
       {children}
     </section>
   );

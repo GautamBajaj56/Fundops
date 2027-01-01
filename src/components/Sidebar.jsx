@@ -8,7 +8,9 @@ function Sidebar() {
       <nav className="sidebar-nav">
         <ul>
           <li>
-            <a href="/" className="active">Overview</a>
+            <a href="/" className="active" aria-current="page">
+              Overview
+            </a>
           </li>
 
           <li>

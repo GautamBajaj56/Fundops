@@ -57,19 +57,21 @@ function App() {
       <Sidebar />
       <main className="app-main">
         <Navbar />
-        <section className="dashboard-intro">
-          <h2>Welcome back, Gautam</h2>
-          <p>Here’s a quick look at your operations today.</p>
-        </section>
-        <DashboardPanel title="Key metrics">
-          <MetricsSection metrics={metrics} />
-        </DashboardPanel>
-        <DashboardPanel title="Recent tasks">
-          <TaskList tasks={tasks} />
-        </DashboardPanel>
-        <DashboardPanel title="Funds">
-          <FundTable funds={funds} onPrint = {handlePrintFunds} />
-        </DashboardPanel>
+        <div className="dashboard-content">
+          <section className="dashboard-intro">
+            <h2>Welcome back, Gautam</h2>
+            <p>Here’s a quick look at your operations today.</p>
+          </section>
+          <DashboardPanel title="Key metrics">
+            <MetricsSection metrics={metrics} />
+          </DashboardPanel>
+          <DashboardPanel title="Recent tasks">
+            <TaskList tasks={tasks} />
+          </DashboardPanel>
+          <DashboardPanel title="Funds">
+            <FundTable funds={funds} onPrint={handlePrintFunds} />
+          </DashboardPanel>
+        </div>
       </main>
     </div>
   );
