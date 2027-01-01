@@ -30,6 +30,8 @@ React, JavaScript, Vite, plain CSS. React Router from M7.
 - [x] M1 — Your UI as a Tree task completed
 - [x] M1 checkpoint feature: reusable metric card and funds table implemented
 - [ ] M1 checkpoint explanation: explain stable keys and purity before moving to M2
+- [x] M2 — Responding to Events: fund print callback passed from App to FundTable
+- [ ] M2 next page: State: A Component's Memory
 
 The feature and concept history is recorded in [LEARNINGS.md](LEARNINGS.md).
 

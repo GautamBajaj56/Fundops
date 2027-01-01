@@ -5,8 +5,9 @@ function formatCommittedCapital(amountMinorUnits, currency) {
   }).format(amountMinorUnits / 100);
 }
 
-export default function FundTable({ funds }) {
+export default function FundTable({ funds, onPrint}) {
   return (
+    <>
     <table>
       <caption>Fund overview</caption>
       <thead>
@@ -33,5 +34,8 @@ export default function FundTable({ funds }) {
         ))}
       </tbody>
     </table>
+    <button onClick = {onPrint}>Print</button>
+    </>
+    
   );
 }

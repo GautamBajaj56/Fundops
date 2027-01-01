@@ -48,6 +48,9 @@ function App() {
       status: 'Investing',
     },
   ];
+  function handlePrintFunds(){
+    window.print();
+  }
 
   return (
     <div className="app-layout">
@@ -65,7 +68,7 @@ function App() {
           <TaskList tasks={tasks} />
         </DashboardPanel>
         <DashboardPanel title="Funds">
-          <FundTable funds={funds} />
+          <FundTable funds={funds} onPrint = {handlePrintFunds} />
         </DashboardPanel>
       </main>
     </div>
