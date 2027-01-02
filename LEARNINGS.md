@@ -25,4 +25,4 @@ each task is reviewed and before starting the next one.
 
 ## Next lesson
 
-M1 — Your UI as a Tree task is complete. M1 checkpoint remains.
+M2 — State: A Component's Memory. Article read; fund follow-up toggle task is next.
