@@ -57,11 +57,7 @@
   font-size: 13px;
 }
 
-.fund-table tbody td:last-child {
-  text-align: right;
-}
-
-.fund-table tbody td:last-child button {
+.follow-up-button {
   min-height: 30px;
   padding: 5px 10px;
   border: 1px solid #cfddd6;
@@ -74,14 +70,18 @@
   white-space: nowrap;
 }
 
-.fund-table tbody td:last-child button:hover {
+.follow-up-button:hover {
   border-color: #9cbcac;
   background: #edf5f0;
 }
 
-.fund-table tbody td:last-child button:focus-visible {
+.follow-up-button:focus-visible {
   outline: 3px solid #77b9a0;
   outline-offset: 2px;
+}
+
+.fund-table tbody td:last-child {
+  text-align: right;
 }
 
 .fund-table tbody tr:last-child th,

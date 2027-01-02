@@ -1,36 +1,39 @@
-import { useState } from 'react'; 
+import { useState } from 'react';
 import './FundTable.css';
 
-function FundRow({fund}){
-  const [status,setStatus] = useState(false)
+function FundRow({ fund }) {
+  const [isFlagged, setIsFlagged] = useState(false);
 
-  return <>
-  <tr>
-                <th scope="row">{fund.name}</th>
-                <td>{fund.vintage}</td>
-                <td className="fund-capital">
-                  {formatCommittedCapital(
-                    fund.committedMinorUnits,
-                    fund.currency,
-                  )}
-                </td>
-                <td>
-                  <span
-                    className={`fund-status fund-status--${fund.status.toLowerCase()}`}
-                  >
-                    {fund.status}
-                  </span>
-                </td>
-                <td>
-                  {status ? "Flagged for follow-up" : "Flag for follow-up"}
-                </td>
-                <td>
-                  <button onClick = {()=>setStatus(!status)}>{status ? "Unflag" : "Flag"}</button>
-                </td>
-              </tr>
-  
-  </>
+  function handleToggleFlag() {
+    setIsFlagged((currentIsFlagged) => !currentIsFlagged);
+  }
 
+  return (
+    <tr>
+      <th scope="row">{fund.name}</th>
+      <td>{fund.vintage}</td>
+      <td className="fund-capital">
+        {formatCommittedCapital(fund.committedMinorUnits, fund.currency)}
+      </td>
+      <td>
+        <span
+          className={`fund-status fund-status--${fund.status.toLowerCase()}`}
+        >
+          {fund.status}
+        </span>
+      </td>
+      <td>
+        <button
+          className="follow-up-button"
+          type="button"
+          aria-pressed={isFlagged}
+          onClick={handleToggleFlag}
+        >
+          {isFlagged ? 'Flagged for follow-up' : 'Flag for follow-up'}
+        </button>
+      </td>
+    </tr>
+  );
 }
 function formatCommittedCapital(amountMinorUnits, currency) {
   return new Intl.NumberFormat('en-IN', {
@@ -39,7 +42,7 @@ function formatCommittedCapital(amountMinorUnits, currency) {
   }).format(amountMinorUnits / 100);
 }
 
-export default function FundTable({ funds, onPrint}) {
+export default function FundTable({ funds, onPrint }) {
   return (
     <div className="fund-table-wrap">
       <div className="fund-table-toolbar">
@@ -57,12 +60,12 @@ export default function FundTable({ funds, onPrint}) {
               <th scope="col">Vintage</th>
               <th scope="col">Committed capital</th>
               <th scope="col">Status</th>
-              <th scope = "col">Follow-up status</th>
+              <th scope="col">Follow-up status</th>
             </tr>
           </thead>
           <tbody>
             {funds.map((fund) => (
-              <FundRow key = {fund.id} fund = {fund}/>
+              <FundRow key={fund.id} fund={fund} />
             ))}
           </tbody>
         </table>
